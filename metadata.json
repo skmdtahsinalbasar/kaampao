@@ -1,0 +1,7 @@
+{
+  "name": "KaamPao - Hyper-local Job Finder",
+  "description": "A commission-free platform connecting informal workers (plumbers, maids, etc.) with local employers for quick jobs. Features include location-based job alerts, simple profiles, and direct contact.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

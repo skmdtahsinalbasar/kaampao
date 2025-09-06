@@ -1,0 +1,24 @@
+{
+  "short_name": "KaamPao",
+  "name": "KaamPao - Hyper-local Job Finder",
+  "description": "A commission-free platform connecting informal workers (plumbers, maids, etc.) with local employers for quick jobs.",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/3B82F6/FFFFFF/png?text=KP",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://placehold.co/512x512/3B82F6/FFFFFF/png?text=KP",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#3B82F6",
+  "background_color": "#f8fafc"
+}
